@@ -23,7 +23,7 @@ WhatsApp::sendText('201234567890', 'Your order is on the way');
 
 ## Requirements
 
-PHP 8.1 or newer, Laravel 10, 11 or 12.
+PHP 8.2 or newer, Laravel 11 or 12.
 
 ## Installation
 
