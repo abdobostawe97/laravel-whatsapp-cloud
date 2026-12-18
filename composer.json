@@ -1,0 +1,57 @@
+{
+    "name": "abdobostawe97/laravel-whatsapp-cloud",
+    "description": "A small, typed Laravel wrapper for the WhatsApp Cloud API: text, template and media messages, webhook verification and parsing, and a fake for tests.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "whatsapp",
+        "whatsapp-cloud-api",
+        "meta",
+        "messaging",
+        "notifications"
+    ],
+    "authors": [
+        {
+            "name": "Abdalrhman Bostawe",
+            "homepage": "https://github.com/abdobostawe97"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "illuminate/contracts": "^10.0 || ^11.0 || ^12.0",
+        "illuminate/http": "^10.0 || ^11.0 || ^12.0",
+        "illuminate/routing": "^10.0 || ^11.0 || ^12.0",
+        "illuminate/support": "^10.0 || ^11.0 || ^12.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5",
+        "illuminate/events": "^10.0 || ^11.0 || ^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "WhatsAppCloud\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "WhatsAppCloud\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "WhatsAppCloud\\WhatsAppCloudServiceProvider"
+            ],
+            "aliases": {
+                "WhatsApp": "WhatsAppCloud\\Facades\\WhatsApp"
+            }
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
